@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Annual-report PDFs stay local; the transcribed numbers (data/input) and results (outputs) are committed.
+data/raw/*
+!data/raw/.gitkeep
+.DS_Store
